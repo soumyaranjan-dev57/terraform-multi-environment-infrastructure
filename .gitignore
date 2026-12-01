@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Variables and secrets
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+.env
+.env.*
+!.env.example
+
+# Private keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Local public key
+infra-app/terra-key-ec2.pub
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
